@@ -14,4 +14,4 @@ title: Privacy policy
 
 If this ever changes, this page will be updated before the new version is released.
 
-Contact: the developer, Dan Manolache, through the [support page](support.html).
+Contact: Dan Manolache, [danmanolac@gmail.com](mailto:danmanolac@gmail.com)

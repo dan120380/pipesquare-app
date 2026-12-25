@@ -3,7 +3,7 @@ title: Support
 ---
 # PipeSquare support
 
-**Contact:** ask a question or report a problem on the [PipeSquare issues page](https://github.com/dan120380/pipesquare-app/issues). Messages there are public, so leave out personal details.
+**Contact:** questions, problems or suggestions? Email [danmanolac@gmail.com](mailto:danmanolac@gmail.com).
 
 ## Common questions
 
